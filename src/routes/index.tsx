@@ -23,31 +23,6 @@ import { useReveal } from "@/hooks/use-reveal";
 
 export const Route = createFileRoute("/")({
   component: Index,
-  head: () => ({
-    meta: [
-      { title: "Alset Educational Institutions | Coaching in Bhavanipuram, Vijayawada" },
-      {
-        name: "description",
-        content:
-          "Result-oriented coaching for Class 1 to Intermediate (CBSE & State). Personalized attention, expert faculty, Olympiad prep in Bhavanipuram, Vijayawada.",
-      },
-      { property: "og:title", content: "Alset Educational Institutions" },
-      {
-        property: "og:description",
-        content: "Result-Oriented Coaching for Academic Excellence in Vijayawada.",
-      },
-    ],
-    links: [
-      {
-        rel: "preconnect",
-        href: "https://fonts.googleapis.com",
-      },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap",
-      },
-    ],
-  }),
 });
 
 const services = [
